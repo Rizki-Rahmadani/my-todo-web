@@ -1,0 +1,33 @@
+.bg-card {
+    background-color: #ffffffff;
+}
+
+.bg-button {
+    background-color: #8746ffff;
+    color: #ffffffff;
+}
+
+.bg-button:hover {
+    background-color: #6227d1ff;
+    color: #ffffffff;
+}
+
+.badge-soft-danger {
+    background-color: #fde2e1;
+    color: #b02a37;
+}
+
+.badge-soft-warning {
+    background-color: #fff3cd;
+    color: #997404;
+}
+
+.badge-soft-success {
+    background-color: #cdffd4ff;
+    color: #049953ff;
+}
+
+.badge-soft-info {
+    background-color: rgb(205, 252, 255);
+    color: rgb(4, 106, 153);
+}
